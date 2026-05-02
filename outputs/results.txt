@@ -1,0 +1,6 @@
+HOUSE PRICE PREDICTION REPORT
+Predicted Price: ₹ 3356424.81
+Area: 1801
+Bedrooms: 3
+Location: Suburban
+Furnished: Yes
